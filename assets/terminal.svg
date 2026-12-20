@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 332" width="920" height="332" role="img" aria-labelledby="title desc">
+  <title id="title">YuZhang-Chen developer terminal</title>
+  <desc id="desc">Student at National Kaohsiung University of Science and Technology. Project interests: AI agents, multimodal AI, IoT and web development.</desc>
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111e2b"/><stop offset="1" stop-color="#0b111a"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="918" height="330" rx="17" fill="url(#shell)" stroke="#344352" stroke-width="2"/>
+  <path d="M18 1H902Q919 1 919 18V45H1V18Q1 1 18 1Z" fill="#1b2735"/>
+  <path d="M1 45H919" stroke="#344352"/>
+  <circle cx="24" cy="23" r="5" fill="#ff7067"/><circle cx="42" cy="23" r="5" fill="#edb956"/><circle cx="60" cy="23" r="5" fill="#54ca83"/>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+    <text x="460" y="28" text-anchor="middle" fill="#a6b8cb" font-size="13">yuzhang@github: ~/profile</text>
+    <text x="30" y="79" font-size="16" fill="#73e2a7">❯ <tspan fill="#d7e2ed">whoami</tspan></text>
+    <text x="28" y="127" font-size="39" font-weight="bold" fill="#f1f6fc">YuZhang-Chen</text>
+    <text x="30" y="157" font-size="16" fill="#a6b8cb">Student @ NKUST</text>
+    <text x="30" y="197" font-size="16" fill="#73e2a7">❯ <tspan fill="#d7e2ed">cat focus.txt</tspan></text>
+    <text x="30" y="228" font-size="15" fill="#8bc7ff">AI agents / multimodal AI / IoT / web</text>
+    <text x="30" y="270" font-size="16" fill="#73e2a7">❯</text>
+    <rect x="51" y="256" width="9" height="18" rx="1" fill="#73e2a7"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.5s" repeatCount="indefinite"/></rect>
+    <path d="M472 76V280" stroke="#344352"/>
+    <text x="502" y="89" font-size="13" letter-spacing="1.4" fill="#a6b8cb">PROJECT INTERESTS</text>
+    <g font-size="15">
+      <rect x="502" y="108" width="387" height="43" rx="7" fill="#162737" stroke="#284257"/><circle cx="520" cy="129.5" r="4" fill="#73e2a7"/><text x="534" y="135" fill="#dce8f4">Agentic AI &amp; WebMCP</text>
+      <rect x="502" y="163" width="387" height="43" rx="7" fill="#162737" stroke="#284257"/><circle cx="520" cy="184.5" r="4" fill="#80b9ff"/><text x="534" y="190" fill="#dce8f4">Vision-Language Models</text>
+      <rect x="502" y="218" width="387" height="43" rx="7" fill="#162737" stroke="#284257"/><circle cx="520" cy="239.5" r="4" fill="#d1a6ff"/><text x="534" y="245" fill="#dce8f4">Smart Home &amp; Digital Twins</text>
+    </g>
+    <path d="M1 291H919" stroke="#344352"/>
+    <text x="30" y="314" fill="#7e92a7" font-size="12">PROFILE / README.md</text>
+    <text x="889" y="314" text-anchor="end" fill="#73e2a7" font-size="12">BUILD · LEARN · EXPLORE</text>
+  </g>
+</svg>

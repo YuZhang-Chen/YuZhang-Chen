@@ -38,16 +38,20 @@ $ cat focus.txt
 
 ## Tech stack
 
-Tools and technologies I use or have been learning.
+Tools and technologies I use or have been learning through my projects.
 
 | Area | Tools |
 | :--- | :--- |
-| Languages | <img src="https://skillicons.dev/icons?i=python,php,r,java,go&amp;theme=dark" alt="Python, PHP, R, Java and Go"/> |
-| Frontend | <img src="https://skillicons.dev/icons?i=html,css,js,react&amp;theme=dark" alt="HTML, CSS, JavaScript and React"/> |
-| Databases | <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgresql&amp;theme=dark" alt="MySQL, SQLite and PostgreSQL"/> |
-| Cloud &amp; DevOps | <img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker&amp;theme=dark" alt="Azure, AWS, Google Cloud and Docker"/> |
-| Operating systems | <img src="https://skillicons.dev/icons?i=windows,ubuntu&amp;theme=dark" alt="Windows and Ubuntu"/> |
-| Developer tools | <img src="https://skillicons.dev/icons?i=vscode,postman,git&amp;theme=dark" alt="VS Code, Postman and Git"/> |
+| Languages | <img src="https://skillicons.dev/icons?i=python,php,r,java,go,cs,ts&amp;theme=dark&amp;perline=5" alt="Python, PHP, R, Java, Go, C# and TypeScript"/> |
+| Frontend &amp; 3D | <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,threejs,vite,styledcomponents&amp;theme=dark&amp;perline=5" alt="HTML, CSS, JavaScript, React, Bootstrap, Three.js, Vite and Styled Components"/> |
+| Backend | <img src="https://skillicons.dev/icons?i=fastapi,flask,laravel,dotnet,nodejs&amp;theme=dark&amp;perline=5" alt="FastAPI, Flask, Laravel, .NET and Node.js"/> |
+| AI &amp; Data Science | <img src="https://skillicons.dev/icons?i=pytorch,sklearn&amp;theme=dark&amp;perline=5" alt="PyTorch and scikit-learn"/><br/><img src="https://img.shields.io/badge/NumPy-202b38?style=flat-square&amp;logo=numpy&amp;logoColor=white" height="24" alt="NumPy"/> <img src="https://img.shields.io/badge/pandas-202b38?style=flat-square&amp;logo=pandas&amp;logoColor=white" height="24" alt="pandas"/> <img src="https://img.shields.io/badge/Matplotlib-202b38?style=flat-square" height="24" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Hugging%20Face-202b38?style=flat-square&amp;logo=huggingface&amp;logoColor=white" height="24" alt="Hugging Face"/> <img src="https://img.shields.io/badge/Streamlit-202b38?style=flat-square&amp;logo=streamlit&amp;logoColor=white" height="24" alt="Streamlit"/> <img src="https://img.shields.io/badge/Gradio-202b38?style=flat-square&amp;logo=gradio&amp;logoColor=white" height="24" alt="Gradio"/> |
+| LLMs &amp; AI Agents | <img src="https://img.shields.io/badge/Gemini-202b38?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" height="24" alt="Gemini"/> <img src="https://img.shields.io/badge/OpenAI%20API-202b38?style=flat-square" height="24" alt="OpenAI API"/> <img src="https://img.shields.io/badge/vLLM-202b38?style=flat-square" height="24" alt="vLLM"/> <img src="https://img.shields.io/badge/Whisper-202b38?style=flat-square" height="24" alt="Whisper"/> <img src="https://img.shields.io/badge/MCP-202b38?style=flat-square" height="24" alt="MCP"/> <img src="https://img.shields.io/badge/WebMCP-202b38?style=flat-square" height="24" alt="WebMCP"/> <img src="https://img.shields.io/badge/CopilotKit-202b38?style=flat-square" height="24" alt="CopilotKit"/> |
+| IoT &amp; Enterprise | <img src="https://skillicons.dev/icons?i=raspberrypi&amp;theme=dark&amp;perline=5" alt="Raspberry Pi"/><br/><img src="https://img.shields.io/badge/MQTT-202b38?style=flat-square&amp;logo=mqtt&amp;logoColor=white" height="24" alt="MQTT"/> <img src="https://img.shields.io/badge/Matter-202b38?style=flat-square" height="24" alt="Matter"/> <img src="https://img.shields.io/badge/SAP-202b38?style=flat-square&amp;logo=sap&amp;logoColor=white" height="24" alt="SAP"/> <img src="https://img.shields.io/badge/OData-202b38?style=flat-square" height="24" alt="OData"/> |
+| Databases | <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgresql&amp;theme=dark&amp;perline=5" alt="MySQL, SQLite and PostgreSQL"/> |
+| Cloud &amp; DevOps | <img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,githubactions&amp;theme=dark&amp;perline=5" alt="Azure, AWS, Google Cloud, Docker and GitHub Actions"/> |
+| Operating systems | <img src="https://skillicons.dev/icons?i=windows,ubuntu&amp;theme=dark&amp;perline=5" alt="Windows and Ubuntu"/> |
+| Developer tools | <img src="https://skillicons.dev/icons?i=vscode,postman,git,npm,vitest&amp;theme=dark&amp;perline=5" alt="VS Code, Postman, Git, npm and Vitest"/><br/><img src="https://img.shields.io/badge/uv-202b38?style=flat-square&amp;logo=uv&amp;logoColor=white" height="24" alt="uv"/> <img src="https://img.shields.io/badge/pytest-202b38?style=flat-square&amp;logo=pytest&amp;logoColor=white" height="24" alt="pytest"/> <img src="https://img.shields.io/badge/Composer-202b38?style=flat-square&amp;logo=composer&amp;logoColor=white" height="24" alt="Composer"/> |
 
 ## GitHub activity
 
